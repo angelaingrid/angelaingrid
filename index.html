@@ -21,10 +21,27 @@
     }
   </script>
   <style>
-    /* 黃金 17px 基準字級：手機閱讀清晰且大幅減少折行 */
+    /* 放大全站基準字級至 19px，卡片內文字更清晰好讀 */
     html {
-      font-size: 17px;
+      font-size: 19px;
       scroll-behavior: smooth;
+    }
+    /* 卡片內文字比例放大，同時維持底部導覽列精緻不擠壓 */
+    main .text-\[11px\] {
+      font-size: 0.78rem !important;
+      line-height: 1.5 !important;
+    }
+    main .text-xs {
+      font-size: 0.86rem !important;
+      line-height: 1.6 !important;
+    }
+    main .text-sm {
+      font-size: 0.96rem !important;
+      line-height: 1.65 !important;
+    }
+    main .text-base {
+      font-size: 1.08rem !important;
+      line-height: 1.5 !important;
     }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -350,7 +367,7 @@
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-sky-500 ring-4 ring-white"></span>
             <div class="font-bold text-slate-900">11:00 抵達新千歲 ➔ 12:10–13:10 永旺千歲店 (AEON) 採買</div>
-            <p class="text-slate-600 text-xs mt-0.5">12:00 包車出發中停永旺千歲店，買午餐熟食、北海道鮮奶、水果與零食飲料，13:10 上車往星野。</p>
+            <p class="text-slate-600 text-xs mt-0.5">12:00 包車出發中停永旺千歲店，買午餐熟食、北海道鮮奶、水果、零食飲料與<strong>北海道限定啤酒（Sapporo Classic 金罐＆冬季限定綠罐富良野 VINTAGE、網走流冰藍啤酒）</strong>，13:10 上車往星野。</p>
             <a href="https://www.google.com/maps/search/?api=1&query=イオン千歳店" target="_blank" class="inline-flex items-center gap-1 mt-1 text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">📍 開啟永旺千歲店地圖</a>
           </div>
           <div class="relative">
@@ -519,7 +536,7 @@
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-indigo-600 ring-4 ring-white"></span>
             <div class="font-bold text-slate-900">09:33 搭 JR 往小樽 ➔ 10:15 三角市場海鮮早午餐 🦀</div>
-            <p class="text-slate-600 text-xs mt-0.5">出小樽站左手邊步行 1 分鐘即達三角市場，現剖帝王蟹、海膽鮭魚卵丼。</p>
+            <p class="text-slate-600 text-xs mt-0.5">出小樽站左手邊步行 1 分鐘即達三角市場，現剖帝王蟹、海膽鮭魚卵丼（別忘了點一杯<strong>小樽在地精釀啤酒 Otaru Beer</strong>）。</p>
           </div>
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-indigo-600 ring-4 ring-white"></span>
@@ -536,19 +553,20 @@
             <p class="text-slate-600 text-xs mt-0.5 leading-relaxed">
               • <strong>👟 Sports Depo 光星店（10:00–21:00｜On 昂跑授權經銷商）：</strong>位於東區北9條東4丁目1-10（<strong>就在札幌諏訪神社旁邊！</strong>從 JR 札幌站轉地鐵東豐線 1 站至「北13條東站」步行 7 分鐘，或從札幌站北口搭計程車約 5 分鐘），專賣 <strong>On 昂跑 Cloudmonster / Cloudtilt / Cloudsurfer</strong> 等鞋款與運動服飾，滿額可辦免稅＋搭配優惠券 5% OFF！<br>
               • <strong>⛩️ 順遊備選｜札幌諏訪神社（09:00–17:00）：</strong>與 Sports Depo 光星店同在「北13條東站」生活圈（2 號出口步行 3 分鐘），逛鞋前或逛鞋後順路拍花手水＆買御朱印（17:00 關門）。<br>
-              • <strong>JR 札幌站＆大通／狸小路商圈：</strong>大丸百貨（5% OFF 券）、STELLAR PLACE、PARCO、唐吉訶德（最高 10%+7% 免稅優惠）掃貨，戰利品可先放回東急 Stay 飯店！
+              • <strong>🏬 大丸札幌店（10:00–20:00｜5% OFF 券）：</strong>B1 必買全球唯一<strong>「BLUE POND」焦糖牛奶夾心餅乾（常溫可帶回台）＆ 17:00 限量青池焦糖起司蛋糕</strong>；1F 另有 <strong>SNOWS 冬季限定快閃櫃</strong>。<br>
+              • <strong>🛍️ 札幌站＆大通／狸小路商圈：</strong>STELLAR PLACE、PARCO、唐吉訶德（最高 10%+7% 免稅優惠）掃貨，戰利品可先放回東急 Stay 飯店！
             </p>
             <div class="flex flex-wrap gap-1.5 mt-1">
               <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrxJQ6hIpC18R6-ExlWQFjrk" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">👟 Sports Depo 光星店 (買 On)</a>
               <a href="https://www.google.com/maps/search/?api=1&query=札幌諏訪神社" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-2.5 py-1 rounded-lg">⛩️ 備選：札幌諏訪神社</a>
-              <a href="https://www.google.com/maps/search/?api=1&query=大丸札幌店" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-pink-700 bg-pink-50 border border-pink-200 px-2.5 py-1 rounded-lg">📍 大丸札幌店</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=大丸札幌店" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-pink-700 bg-pink-50 border border-pink-200 px-2.5 py-1 rounded-lg">📍 大丸札幌店 (BLUE POND)</a>
               <a href="https://www.google.com/maps/search/?api=1&query=狸小路商店街" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg">📍 狸小路商店街</a>
             </div>
           </div>
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-indigo-600 ring-4 ring-white"></span>
             <div class="font-bold text-indigo-900">19:00 晚餐：風土 燒肉 ➔ 餐後：すすきの天然温泉 湯香郷 ♨️</div>
-            <p class="text-slate-600 text-xs mt-0.5">薄野和牛燒肉，餐後步行至 Jasmac Plaza 飯店「湯香郷」泡天然露天風呂（¥2,750 起）。</p>
+            <p class="text-slate-600 text-xs mt-0.5">薄野和牛燒肉（必點北海道限定 <strong>Sapporo Classic 生啤酒</strong>），餐後步行至 Jasmac Plaza 飯店「湯香郷」泡天然露天風呂（¥2,750 起）。</p>
             <div class="flex flex-wrap gap-1.5 mt-1">
               <a href="https://maps.app.goo.gl/XZyBUQ8ZERfnuewb7" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-lg">📍 風土燒肉</a>
               <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJDyeEt4cpC18R3KbNqPJ-k-g" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-2.5 py-1 rounded-lg">♨️ 湯香郷溫泉</a>
@@ -591,7 +609,7 @@
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-4 ring-white"></span>
             <div class="font-bold text-slate-900">10:40–12:00 國內線 1F 人工寄放行李 ➔ 2F–3F 掃貨吃拉麵</div>
-            <p class="text-slate-600 text-xs mt-0.5">1F 寄放 7 件大行李箱（¥600–¥1,000／件），上 2F 搶購美瑛選果玉米麵包、SNOWS、ROYCE'、六花亭。</p>
+            <p class="text-slate-600 text-xs mt-0.5">1F 寄放 7 件大行李箱（¥600–¥1,000／件），上 2F 搶購美瑛選果玉米麵包、SNOWS、ROYCE'、六花亭、北海道限定啤酒。</p>
           </div>
           <div class="relative">
             <span class="absolute -left-[19px] top-1.5 w-2.5 h-2.5 rounded-full bg-amber-500 ring-4 ring-white"></span>
@@ -622,6 +640,15 @@
         <div class="bg-sky-50/70 border border-sky-100 rounded-xl p-2.5 text-xs text-slate-700 space-y-1">
           <div>• <strong>♨️ 木林之湯：</strong>15:00–23:00 露天風呂＋三溫暖，住客免費（附毛巾）。</div>
           <div>• <strong>🥂 迎賓茶飲：</strong>The Tower 1F「Cafe Lounge Yukku Yukku」免費咖啡氣泡酒。</div>
+          <div>• <strong>🧊 房內設備：</strong>備有小冰箱與電熱水壺（無微波爐，大廳公共區設有公用微波爐）。</div>
+        </div>
+        <div class="bg-rose-50/80 border border-rose-200 rounded-xl p-2.5 text-xs text-slate-700 space-y-1.5">
+          <div class="font-black text-rose-900">🎄 星野冬季限定活動（地點：hotalu street 螢火蟲街道）</div>
+          <div>• <strong>🎪 聖誕市集：</strong>每日 <strong>16:00 – 22:00</strong>（充滿農場恩賜與限定商品的浪漫市集）。</div>
+          <div>• <strong>✨ 聖誕無人機燈光秀（「農場×聖誕」夜空動畫＋聖誕老人合照）：</strong><br>
+            <span class="text-slate-600">▸ <strong>12/09 (週三・停演日)：</strong>無人機停演，<strong>18:30 聖誕老人伴隨音樂登場</strong>可合照收禮物。<br>
+            ▸ <strong>12/10 (週四・演出日⭐)：</strong>每日 2 場（<strong>第 1 場 18:30～ ／ 第 2 場 21:00～</strong>，週二四六日演出），夜空浮現聖誕樹與乳牛動畫，尾聲聖誕老人登場送禮合照！</span>
+          </div>
         </div>
         <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200">
           <div class="flex items-center justify-between mb-1">
@@ -1089,11 +1116,11 @@
         <h2 class="text-base font-black text-slate-900">🏆 6天行程「必吃・必買・必拍」精華表</h2>
         <div class="border border-sky-200 rounded-xl p-2.5">
           <div class="font-black text-sky-800">🏔️ 星野（D1–2）</div>
-          <div>必吃：SORA 鮭魚親子丼、hal 長腳蟹腳、湯咖哩 GARAKU｜必買：星野農場鮮奶優格｜必拍：霧冰平台、水之教會</div>
+          <div>必吃：SORA 鮭魚親子丼、hal 長腳蟹腳、湯咖哩 GARAKU、Sapporo Classic 啤酒｜必買：星野農場鮮奶優格｜必拍：霧冰平台、水之教會</div>
         </div>
         <div class="border border-emerald-200 rounded-xl p-2.5">
           <div class="font-black text-emerald-800">🎄 美瑛（D3）</div>
-          <div>必吃：純平洋食炸蝦丼／だいまる咖哩烏龍麵、美瑛霜淇淋｜必買：美瑛小麥工房夢之力吐司＆黑豆麵包｜必拍：聖誕樹之木、青池藍調點燈</div>
+          <div>必吃：純平洋食炸蝦丼／JUNDOG 飯捲／だいまる咖哩烏龍麵、美瑛霜淇淋｜必買：美瑛小麥工房夢之力吐司＆黑豆麵包｜必拍：聖誕樹之木、青池藍調點燈</div>
         </div>
         <div class="border border-amber-200 rounded-xl p-2.5">
           <div class="font-black text-amber-800">🐧 旭川＆砂川（D3–4）</div>
@@ -1101,11 +1128,11 @@
         </div>
         <div class="border border-indigo-200 rounded-xl p-2.5">
           <div class="font-black text-indigo-800">🍰 小樽（D5）</div>
-          <div>必吃：三角市場帝王蟹海膽丼、北菓樓泡芙、LeTAO 起司蛋糕｜必買：LeTAO 紅茶餅乾、開拓米菓｜必拍：淺草橋白天雪景運河</div>
+          <div>必吃：三角市場帝王蟹海膽丼、小樽啤酒（Otaru Beer）、北菓樓泡芙、LeTAO 起司蛋糕｜必買：LeTAO 紅茶餅乾、開拓米菓｜必拍：淺草橋白天雪景運河</div>
         </div>
         <div class="border border-rose-200 rounded-xl p-2.5">
           <div class="font-black text-rose-800">✈️ 札幌＆機場（D4–6）</div>
-          <div>必吃：炉端 芯々、風土和牛燒肉、Kinotoya 霜淇淋｜必買：Sports Depo On 跑鞋、機場限定玉米麵包、SNOWS、ROYCE'、六花亭｜必拍：大通白色燈飾（備選：札幌諏訪神社花手水）</div>
+          <div>必吃：炉端 芯々、風土和牛燒肉＋Sapporo Classic 生啤、Kinotoya 霜淇淋｜必買：Sports Depo On 跑鞋、大丸 B1 BLUE POND 焦糖餅乾、Sapporo Classic 富良野 VINTAGE 綠罐＆網走流冰藍啤酒、機場限定玉米麵包、SNOWS、ROYCE'、六花亭｜必拍：大通白色燈飾（備選：札幌諏訪神社花手水）</div>
         </div>
       </div>
     </section>
@@ -1239,8 +1266,8 @@
   </main>
 
   <!-- ==================== 底部雙層導覽列 ==================== -->
-  <!-- 上層：「••• 更多」展開的 7 個工具子選單 -->
-  <div id="more-sub-drawer" class="fixed bottom-16 left-0 right-0 z-40 hidden px-2.5 pb-2 bottom-nav-safe">
+  <!-- 上層：「••• 更多」展開的工具子選單 -->
+  <div id="more-sub-drawer" class="fixed bottom-16 left-0 right-0 z-50 hidden px-2.5 pb-2 bottom-nav-safe">
     <div class="max-w-2xl mx-auto bg-slate-900/95 backdrop-blur-md border border-slate-700 rounded-2xl p-2 shadow-2xl">
       <div class="grid grid-cols-4 gap-1.5 text-center">
         <button type="button" onclick="selectSubTab('currency')" id="subtab-currency" class="sub-tab-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl text-slate-200 hover:bg-slate-800 transition">
@@ -1280,27 +1307,27 @@
   </div>
 
   <!-- 最底層：5 格主導覽列（航班 ➔ 行程 ➔ 住宿 ➔ 共同支出 ➔ 更多） -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-lg bottom-nav-safe">
+  <nav class="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-lg bottom-nav-safe">
     <div class="max-w-2xl mx-auto grid grid-cols-5 h-16">
-      <button type="button" onclick="switchTab('flights')" id="tab-flights" class="tab-btn flex flex-col items-center justify-center text-blue-600 font-black transition">
-        <span class="text-lg leading-none">✈️</span>
-        <span class="nav-label text-xs mt-1">航班</span>
+      <button type="button" onclick="switchTab('flights')" id="tab-flights" class="tab-btn flex flex-col items-center justify-center text-blue-600 font-black transition cursor-pointer">
+        <span class="text-lg leading-none pointer-events-none">✈️</span>
+        <span class="nav-label text-xs mt-1 pointer-events-none">航班</span>
       </button>
-      <button type="button" onclick="switchTab('itinerary')" id="tab-itinerary" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition">
-        <span class="text-lg leading-none">🗺️</span>
-        <span class="nav-label text-xs mt-1">行程</span>
+      <button type="button" onclick="switchTab('itinerary')" id="tab-itinerary" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition cursor-pointer">
+        <span class="text-lg leading-none pointer-events-none">🗺️</span>
+        <span class="nav-label text-xs mt-1 pointer-events-none">行程</span>
       </button>
-      <button type="button" onclick="switchTab('hotels')" id="tab-hotels" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition">
-        <span class="text-lg leading-none">🏨</span>
-        <span class="nav-label text-xs mt-1">住宿</span>
+      <button type="button" onclick="switchTab('hotels')" id="tab-hotels" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition cursor-pointer">
+        <span class="text-lg leading-none pointer-events-none">🏨</span>
+        <span class="nav-label text-xs mt-1 pointer-events-none">住宿</span>
       </button>
-      <button type="button" onclick="switchTab('expense')" id="tab-expense" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition">
-        <span class="text-lg leading-none">📒</span>
-        <span class="nav-label text-xs mt-1">共同支出</span>
+      <button type="button" onclick="switchTab('expense')" id="tab-expense" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition cursor-pointer">
+        <span class="text-lg leading-none pointer-events-none">📒</span>
+        <span class="nav-label text-xs mt-1 pointer-events-none">共同支出</span>
       </button>
-      <button type="button" onclick="toggleMoreDrawer()" id="tab-more" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition">
-        <span class="text-lg leading-none">•••</span>
-        <span class="nav-label text-xs mt-1">更多</span>
+      <button type="button" onclick="toggleMoreDrawer()" id="tab-more" class="tab-btn flex flex-col items-center justify-center text-slate-500 font-bold transition cursor-pointer">
+        <span class="text-lg leading-none pointer-events-none">•••</span>
+        <span class="nav-label text-xs mt-1 pointer-events-none">更多</span>
       </button>
     </div>
   </nav>
@@ -1660,7 +1687,7 @@
       },
       d5: {
         title: '👟 DAY 5 (12/13) 小樽早鳥慢遊 ➔ Sports Depo 買 On 跑鞋＆札幌逛街',
-        subtitle: 'JR 札幌站 ➔ 小樽三角市場＆運河堺町通 ➔ Sports Depo 光星店（備選諏訪神社）＆市區逛街 ➔ 薄野燒肉泡湯',
+        subtitle: 'JR 札幌站 ➔ 小樽三角市場＆運河堺町通 ➔ Sports Depo 光星店（備選諏訪神社）＆大丸 B1 BLUE POND ➔ 薄野燒肉泡湯',
         gmapsUrl: 'https://www.google.com/maps/dir/Sapporo+Station/Otaru+Sankaku+Market/Otaru+Canal/Sports+Depo+Kosei+Sapporo/Sapporo+Station/Susukino',
         color: '#4f46e5',
         viewBox: '35 85 215 115',
@@ -1668,7 +1695,7 @@
           { name: '1. JR 札幌站', shortLabel: 'JR 札幌站', emoji: '🚆', time: '09:33 出發', x: 168, y: 148, align: 'right', note: '搭快速 Airport 31 號往小樽（建議加購 u-Seat 指定席）' },
           { name: '2. 小樽三角市場', shortLabel: '三角市場', emoji: '🦀', time: '10:15–11:45', x: 88, y: 112, align: 'top', note: '出站步行 1 分鐘・現剖帝王蟹與海膽鮭魚卵早午餐' },
           { name: '3. 小樽運河＆堺町通', shortLabel: '運河・堺町通', emoji: '🍰', time: '11:45–14:30', x: 82, y: 134, align: 'left', note: '白天拍雪景運河、逛 LeTAO 觀景台與北菓樓，14:30 或 15:00 搭 JR 回札幌' },
-          { name: '4. Sports Depo 光星店（買 On）＆札幌逛街（備選諏訪神社）', shortLabel: 'Sports Depo(On)', emoji: '👟', time: '15:30–18:45', x: 148, y: 144, align: 'top', note: '地鐵北13條東站步行7分（或計程車5分）到 Sports Depo 光星店買 On 跑鞋（可免稅＋5%OFF），旁邊就是備選「札幌諏訪神社」（17:00前），之後回大丸＆狸小路逛街！' },
+          { name: '4. Sports Depo 光星店（買 On）＆大丸札幌（BLUE POND / SNOWS）', shortLabel: 'Sports Depo(On)', emoji: '👟', time: '15:30–18:45', x: 148, y: 144, align: 'top', note: '地鐵北13條東站步行7分（或計程車5分）到 Sports Depo 光星店買 On 跑鞋（免稅＋5%OFF），旁邊有備選「札幌諏訪神社」（17:00前）；接著逛大丸札幌 B1 買全球唯一「BLUE POND」焦糖牛奶餅乾（17:00 另有青池起司蛋糕）＆ 1F SNOWS！' },
           { name: '5. 薄野風土燒肉＆湯香郷', shortLabel: '風土燒肉・湯', emoji: '♨️', time: '19:00 晚餐', x: 162, y: 172, align: 'bottom', note: '19:00 訂位和牛燒肉・餐後步行至湯香郷天然溫泉泡湯' }
         ]
       },
@@ -2400,19 +2427,22 @@
     }
 
     // ==================== 伴手禮清單 ====================
-    const SOUVENIR_STORAGE_KEY = 'hokkaido_2026_souvenirs_v6';
+    const SOUVENIR_STORAGE_KEY = 'hokkaido_2026_souvenirs_v9';
     const DEFAULT_SOUVENIRS = [
       { id: 's1', cat: 'biei', name: '美瑛小麥工房 100%夢之力生吐司（¥580・限購5個）', place: 'D3 美瑛選果・美瑛小麥工房', emoji: '🍞', checked: false },
       { id: 's1b', cat: 'biei', name: '美瑛小麥工房 爆量黑豆麵包（限購5個）', place: 'D3 美瑛選果・美瑛小麥工房', emoji: '🫘', checked: false },
       { id: 's2', cat: 'airport', name: '美瑛選果 機場限定現烤玉米麵包', place: 'D6 新千歲國內線 2F', emoji: '🌽', checked: false },
-      { id: 's3', cat: 'airport', name: '冬季限定 SNOWS 生巧克力夾心餅乾', place: 'D6 新千歲國內線 2F', emoji: '❄️', checked: false },
+      { id: 's3', cat: 'airport', name: 'SNOWS 冬季限定（SNOW SAND 生巧克力夾心餅／森之木樹枝巧克力／森之木年輪蛋糕）', place: 'D5 大丸札幌 1F ／ D6 新千歲國內線 2F（免抽整理券）', emoji: '❄️', checked: false },
+      { id: 's3b', cat: 'airport', name: 'BLUE POND 焦糖牛奶夾心餅乾（Caramel Crispy，常溫可帶回台）／17:00 限量青池起司蛋糕', place: 'D5 大丸札幌店 B1（全球唯一獨家門市）', emoji: '💙', checked: false },
       { id: 's4', cat: 'airport', name: 'ROYCE\' 生巧克力（原味 / 香檳 / 抹茶）', place: 'D6 新千歲國內線 2F', emoji: '🍫', checked: false },
       { id: 's5', cat: 'airport', name: '六花亭 蘭姆葡萄奶油夾心餅＆草莓巧克力', place: 'D5 小樽 / D6 機場', emoji: '🍓', checked: false },
       { id: 's6', cat: 'airport', name: '札幌農學校 北海道牛奶餅乾', place: 'D6 新千歲國內線 2F', emoji: '🥛', checked: false },
       { id: 's7', cat: 'otaru', name: 'LeTAO 紅茶巧克力夾心餅＆雙層起司蛋糕', place: 'D5 小樽堺町通', emoji: '🍰', checked: false },
       { id: 's8', cat: 'otaru', name: '北菓樓 北海道開拓米菓（帆立貝 / 甜蝦）', place: 'D5 小樽堺町通', emoji: '🦐', checked: false },
       { id: 's9', cat: 'airport', name: 'みんなの工場 by SHIRO 砂川限定自調香水', place: 'D4 砂川 SHIRO 工廠', emoji: '🧴', checked: false },
-      { id: 's10', cat: 'airport', name: 'On 昂跑運動鞋（Cloudmonster / Cloudtilt / Cloudsurfer）', place: 'D5 札幌 Sports Depo 光星店', emoji: '👟', checked: false }
+      { id: 's10', cat: 'airport', name: 'On 昂跑運動鞋（Cloudmonster / Cloudtilt / Cloudsurfer）', place: 'D5 札幌 Sports Depo 光星店', emoji: '👟', checked: false },
+      { id: 's11', cat: 'airport', name: '北海道限定啤酒（Sapporo Classic 金罐／冬季限定綠罐富良野 VINTAGE／網走流冰藍啤酒）', place: 'D1 永旺千歲店／全行程超商・Seicomart／D6 新千歲機場', emoji: '🍺', checked: false },
+      { id: 's12', cat: 'otaru', name: '小樽在地精釀啤酒 Otaru Beer（皮爾森 Pilsner / 小麥白啤 Weiss）', place: 'D5 小樽三角市場・堺町通・運河周邊', emoji: '🍻', checked: false }
     ];
 
     let souvenirsList = [];
